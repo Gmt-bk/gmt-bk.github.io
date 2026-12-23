@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 720" role="img" aria-label="劳动教育课程博客横幅">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b2c2a"/>
+      <stop offset="0.62" stop-color="#143f3a"/>
+      <stop offset="1" stop-color="#1d574f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="720" fill="url(#sky)"/>
+  <g stroke="#ffffff" stroke-width="1" opacity="0.045">
+    <path d="M0 90H1440M0 180H1440M0 270H1440M0 360H1440M0 450H1440M0 540H1440M0 630H1440"/>
+    <path d="M120 0V720M300 0V720M480 0V720M660 0V720M840 0V720M1020 0V720M1200 0V720M1380 0V720"/>
+  </g>
+  <circle cx="1170" cy="238" r="132" fill="#a9824b"/>
+  <circle cx="1170" cy="238" r="172" fill="none" stroke="#d9b878" stroke-width="3" opacity="0.35"/>
+  <path d="M0 505 L210 392 L356 468 L538 350 L724 478 L900 386 L1092 492 L1268 404 L1440 500 V720 H0 Z" fill="#2a6a60" opacity="0.45"/>
+  <path d="M0 586 L178 486 L342 556 L520 452 L706 580 L884 470 L1062 574 L1244 488 L1440 582 V720 H0 Z" fill="#103530" opacity="0.92"/>
+  <g fill="#0c2926">
+    <rect x="92" y="560" width="74" height="160" rx="3"/>
+    <rect x="182" y="590" width="58" height="130" rx="3"/>
+    <rect x="1212" y="548" width="82" height="172" rx="3"/>
+    <rect x="1310" y="586" width="62" height="134" rx="3"/>
+  </g>
+  <g stroke="#d8b574" stroke-width="3" stroke-linecap="round" opacity="0.7">
+    <path d="M108 586h18M108 610h18M108 634h18M108 658h18M136 586h14M136 610h14M136 634h14"/>
+    <path d="M196 612h14M196 636h14M196 660h14M220 612h10M220 636h10"/>
+    <path d="M1228 576h18M1228 602h18M1228 628h18M1228 654h18M1258 576h14M1258 602h14M1258 628h14"/>
+    <path d="M1324 612h14M1324 638h14M1324 664h14M1346 612h10M1346 638h10"/>
+  </g>
+  <path d="M552 720 C620 640 706 620 760 566 C812 618 884 646 948 720 Z" fill="#174740"/>
+  <path d="M700 720 C730 668 770 640 800 606 C832 642 868 672 892 720 Z" fill="#1f574f"/>
+  <g transform="translate(772 556)" stroke="#e2c489" stroke-width="5" stroke-linecap="round" opacity="0.85">
+    <path d="M0 34 V-10 M0 -10 C-20 -2 -26 14 -24 30 M0 -10 C20 -2 26 14 24 30"/>
+    <path d="M-34 40 H34"/>
+  </g>
+</svg>

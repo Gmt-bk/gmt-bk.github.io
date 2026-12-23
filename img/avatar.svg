@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="劳动教育博客头像">
+  <circle cx="200" cy="200" r="200" fill="#123c38"/>
+  <circle cx="200" cy="200" r="176" fill="none" stroke="#d8b574" stroke-width="4" opacity="0.55"/>
+  <g fill="none" stroke="#e6c98f" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M96 132 C132 116 168 120 200 142 C232 120 268 116 304 132 V276 C268 260 232 264 200 286 C168 264 132 260 96 276 Z"/>
+    <path d="M200 142 V286"/>
+  </g>
+  <g stroke="#e6c98f" stroke-width="7" stroke-linecap="round" opacity="0.85">
+    <path d="M126 168h38M126 196h38M126 224h28"/>
+    <path d="M236 168h38M236 196h38M246 224h28"/>
+  </g>
+</svg>

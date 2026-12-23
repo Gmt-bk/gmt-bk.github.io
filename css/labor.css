@@ -1,0 +1,42 @@
+/* 劳动教育博客：让数据样例宽表在整页截图中完整展开 */
+#article-container .table-wrap {
+  overflow-x: visible;
+}
+
+#article-container table {
+  display: table;
+  width: 100%;
+  table-layout: auto;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+#article-container table th,
+#article-container table td {
+  padding: 5px 7px;
+  white-space: normal;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  vertical-align: top;
+}
+
+#article-container table thead th {
+  white-space: nowrap;
+}
+
+#article-container > h2 {
+  margin-top: 1.8em;
+  padding-bottom: .35em;
+  border-bottom: 2px solid var(--theme-color);
+}
+
+#article-container strong {
+  color: var(--theme-color);
+}
+
+/* 首页文章卡片封面统一比例 */
+.recent-post-item .post-bg,
+#recent-posts .post-bg {
+  background-size: cover;
+  background-position: center;
+}

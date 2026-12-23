@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="数据清洗主题封面">
+  <defs>
+    <linearGradient id="dbg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5a3a1c"/>
+      <stop offset="1" stop-color="#b07d40"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#dbg2)"/>
+  <circle cx="1010" cy="146" r="102" fill="#e6c384" opacity="0.82"/>
+  <g transform="translate(170 118)">
+    <rect x="0" y="0" width="650" height="430" rx="20" fill="#f4e6cf" opacity="0.95"/>
+    <rect x="0" y="0" width="650" height="66" rx="20" fill="#173f3a"/>
+    <g fill="#173f3a" opacity="0.55">
+      <rect x="36" y="102" width="92" height="18" rx="6"/>
+      <rect x="160" y="102" width="120" height="18" rx="6"/>
+      <rect x="312" y="102" width="80" height="18" rx="6"/>
+      <rect x="424" y="102" width="160" height="18" rx="6"/>
+    </g>
+    <g stroke="#cbb58e" stroke-width="3">
+      <path d="M28 146H622M28 198H622M28 250H622M28 302H622M28 354H622"/>
+      <path d="M140 84V392M292 84V392M404 84V392"/>
+    </g>
+    <g fill="#2c6a60">
+      <rect x="44" y="160" width="70" height="16" rx="5"/>
+      <rect x="160" y="160" width="104" height="16" rx="5"/>
+      <rect x="312" y="160" width="62" height="16" rx="5"/>
+      <rect x="424" y="160" width="132" height="16" rx="5"/>
+      <rect x="44" y="212" width="82" height="16" rx="5"/>
+      <rect x="160" y="212" width="86" height="16" rx="5"/>
+      <rect x="312" y="212" width="74" height="16" rx="5"/>
+      <rect x="424" y="212" width="110" height="16" rx="5"/>
+      <rect x="44" y="264" width="64" height="16" rx="5"/>
+      <rect x="160" y="264" width="118" height="16" rx="5"/>
+      <rect x="312" y="264" width="58" height="16" rx="5"/>
+      <rect x="424" y="264" width="146" height="16" rx="5"/>
+      <rect x="44" y="316" width="90" height="16" rx="5"/>
+      <rect x="160" y="316" width="96" height="16" rx="5"/>
+      <rect x="312" y="316" width="70" height="16" rx="5"/>
+      <rect x="424" y="316" width="124" height="16" rx="5"/>
+    </g>
+  </g>
+  <g transform="translate(850 330)" fill="none" stroke="#f6dfb2" stroke-width="18" stroke-linecap="round">
+    <circle cx="96" cy="96" r="78"/>
+    <path d="M152 152 L238 238"/>
+  </g>
+  <path d="M0 590h1200v85H0z" fill="#3a240f" opacity="0.45"/>
+</svg>

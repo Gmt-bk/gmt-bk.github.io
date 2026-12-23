@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="普通劳动者主题封面">
+  <defs>
+    <linearGradient id="dbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4a2f18"/>
+      <stop offset="1" stop-color="#8a5d2e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#dbg)"/>
+  <circle cx="232" cy="158" r="86" fill="#e3bd7b" opacity="0.8"/>
+  <g fill="#241608" opacity="0.82">
+    <rect x="120" y="330" width="120" height="250" rx="8"/>
+    <rect x="300" y="278" width="150" height="302" rx="8"/>
+    <rect x="520" y="350" width="110" height="230" rx="8"/>
+    <rect x="700" y="296" width="160" height="284" rx="8"/>
+    <rect x="930" y="340" width="120" height="240" rx="8"/>
+  </g>
+  <g stroke="#e9cb93" stroke-width="5" opacity="0.72" stroke-linecap="round">
+    <path d="M146 372h30M146 404h30M146 436h30M146 468h30M146 500h30"/>
+    <path d="M328 322h34M328 356h34M328 390h34M328 424h34M328 458h34M328 492h34M382 322h34M382 356h34M382 390h34M382 424h34M382 458h34"/>
+    <path d="M544 390h28M544 422h28M544 454h28M544 486h28"/>
+    <path d="M728 340h36M728 374h36M728 408h36M728 442h36M728 476h36M784 340h36M784 374h36M784 408h36M784 442h36"/>
+    <path d="M954 382h30M954 414h30M954 446h30M954 478h30"/>
+  </g>
+  <g transform="translate(566 120)" fill="none" stroke="#f2d8a6" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M34 118 h150 a26 26 0 0 1 26 26 v86 h-202 v-86 a26 26 0 0 1 26 -26 Z"/>
+    <path d="M84 118 V86 a26 26 0 0 1 26 -26 h0 a26 26 0 0 1 26 26 v32"/>
+    <circle cx="82" cy="176" r="15"/>
+    <circle cx="168" cy="176" r="15"/>
+  </g>
+  <rect x="0" y="586" width="1200" height="89" fill="#2b1a0c" opacity="0.55"/>
+</svg>
